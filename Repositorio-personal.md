@@ -63,6 +63,8 @@ Al comando que permite subir contenido se le conoce como _"push"_ en el lenguaje
 
 >    `git push origin master`
 
+## 3.1. Primer contenido
+
 Si es la primera vez que subes contenido, es probable que debas especificar quién eres:
 
 ```
