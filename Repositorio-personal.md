@@ -26,4 +26,63 @@ En este punto, ya tienes creado el repositorio local y estará conectado con el 
 
 # __2. Generar token__
 
-El token es un código que permite autenticar el usuario que intenta.
+El token es un código que permite autenticar al usuario que intente manipular el repositorio web subido en GitHub. Es requerido para poder subir y descargar contenido. 
+
+1. Abres tu cuenta personal en GitHub.
+2. Ubicas el avatar en la zona de la derecha de la pantalla.
+3. Abres la opción 'Settings'.
+4. Buscas y accedes a la opción 'Developer settings'.
+5. Te diriges a la opción 'Personal access tokens'.
+6. Generas un nuevo token con la opción 'Generate new token'.
+7. Especificas los datos y los permisos del token y presionas sobre el botón 'Generate token'.
+
+# __3. Subir contenido__
+
+Al comando que permite subir contenido se le conoce como _"push"_ en el lenguaje Git. Para subir contenido necesitas dos cosas: primero, tener actualizado el repositorio local con el contenido del repositorio web; es decir, que los dos estén en la misma versión. Y segundo, que el repositorio local esté conectado con el repositorio web (como se explicó en el primer capítulo).
+
+1. Copias la dirección de la carpeta. Por ejemplo: `C:\Users\juand\Desktop\Trabajo\Misión TIC\Software`.
+2. Abres la terminal y empleas el comando:
+
+>    `cd <dir_rep_local>`
+
+`cd` significa _"change directory"_, o en español: cambio de directorio.
+
+3. (Opcional) Para observar las diferencias entre el repositorio local y el web:
+
+>    `git status`
+
+4. Añades todo el contenido "nuevo".
+
+>    `git add .`
+
+5. Brindas un comentario sobre lo que estás subiendo.
+
+>    `git commit -m "comentario"`
+
+6. Subes el contenido.
+
+>    `git push origin master`
+
+Si es la primera vez que subes contenido, es probable que debas especificar quién eres:
+
+```
+git config --global user.email "tucorreo@gmail.com"
+git config --gloabl user.name "Tu nombre"
+```
+
+Además, es probable que debas utilizar el token que generaste en el capítulo 2.
+
+# __4. Importar información__
+
+El comando Git que permite importar información se conoce como _"pull"_. Para importar la información del repositorio web a tu repositorio local, debes:
+
+1. Copias la dirección de la carpeta. Por ejemplo: `C:\Users\juand\Desktop\Trabajo\Misión TIC\Software`.
+2. Abres la terminal y empleas el comando:
+
+>    `cd <dir_rep_local>`
+
+`cd` significa _"change directory"_, o en español: cambio de directorio.
+
+3. Importar el contenido:
+
+>    `git pull origin master`
