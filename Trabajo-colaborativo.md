@@ -1,4 +1,4 @@
-En la presente sección, se presenta un resumen de cómo subir contenido al repositorio oficial del proyecto grupal a través de esta herramienta.
+En la presente sección, se presenta un resumen de cómo subir contenido al repositorio oficial del proyecto grupal.
 
 1. El dueño del repositorio oficial cree el repositorio en su cuenta personal. 
 2. Los desarrolladores del proyecto, exceptuando al dueño, creen un _fork_ del proyecto haciendo clic sobre el botón `fork` del repositorio oficial.
