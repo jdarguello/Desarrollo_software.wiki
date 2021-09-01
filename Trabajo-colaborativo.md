@@ -15,7 +15,7 @@ Se debe clonar el repositorio para generar un repositorio local en el ordenador 
 2. Abrir la terminal en una dirección de interés y utilizar el comando:
 >    `git clone <url_oficial>`
 
-Ejemplo `<url_oficial>`: `https://github.com/MillerSamqC/Project-CoWork`
+El `<url_oficial>` corresponde a la URL del repositorio oficial del proyecto, no de la copia.
 
 # 2. Administrar repositorio local
 
