@@ -36,3 +36,20 @@ Ejemplo de `<url_fork_personal>`: `https://github.com/jdarguello/Project-CoWork`
 
 >   `git checkout -b <nombre_rama_trabajo>`
 
+# 3. Generar `pull request`
+
+El comando _pull request_ permite subir contenido a la rama `master` del repositorio oficial. Teniendo un desarrollo particular que consideramos listo para subir al repositorio oficial, se emplean los comandos:
+
+1. Añadir contenido:
+
+>    `git add .`
+
+2. Comentar el desarrollo efectuado:
+
+>   `git commit -m "comentario"`
+
+3. Subirlo a la rama de trabajo en el repositorio _copia_:
+
+>   `git push fork <nombre_rama_trabajo>`
+
+4. Acceder al repositorio copia y solicitar el `pull request`.
