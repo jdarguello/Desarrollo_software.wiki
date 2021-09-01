@@ -1,0 +1,38 @@
+En la presente sección, se presenta un resumen de cómo subir contenido al repositorio oficial del proyecto grupal a través de esta herramienta.
+
+1. El dueño del repositorio oficial cree el repositorio en su cuenta personal. 
+2. Los desarrolladores del proyecto, exceptuando al dueño, creen un _fork_ del proyecto haciendo clic sobre el botón `fork` del repositorio oficial.
+
+_NOTA:_ `fork` es una copia del repositorio oficial.
+        `branch` es una rama de trabajo individual.
+
+# 1. Clonar repositorio
+
+Se debe clonar el repositorio para generar un repositorio local en el ordenador personal.
+
+
+1. Copiar el `<url_oficial>`.
+2. Abrir la terminal en una dirección de interés y utilizar el comando:
+>    `git clone <url_oficial>`
+
+Ejemplo `<url_oficial>`: `https://github.com/MillerSamqC/Project-CoWork`
+
+# 2. Administrar repositorio local
+
+Se gestiona la __primera vez__ el repositorio para vincular la cuenta "personal" (fork - copia) y crear ramas de trabajo (_branch_).
+
+1. Abrir la terminal en una dirección de interés.
+2. (Opcional) Observamos direcciones remotas a través del comadno:
+
+>    `git remote -v`
+
+3. Crear conexión con el fork personal.
+
+>    `git remote add fork <url_fork_personal>`
+
+Ejemplo de `<url_fork_personal>`: `https://github.com/jdarguello/Project-CoWork`
+
+4. Crear rama de trabajo personal y acceder a ella:
+
+>   `git checkout -b <nombre_rama_trabajo>`
+
